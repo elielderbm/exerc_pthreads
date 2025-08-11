@@ -12,6 +12,9 @@ Makefile
 *.out
 *.log
 *.swp
+*.bin
+*.exe
+*.dll
 
 # Arquivos temporários
 *.tmp
